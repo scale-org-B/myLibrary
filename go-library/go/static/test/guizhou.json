@@ -1,0 +1,10 @@
+{
+  "serverId": "guizhou-7005",
+  "DN": {
+    "cn": "bidsun.cn",
+    "o": "guizhou",
+    "ou": "guizhou",
+    "surname": "91330110MA2GLDG66X"
+  },
+  "clientServerReceiveUrl": "http://api.ebidsun.com/cloudshieldca/clientServerReceive"
+}

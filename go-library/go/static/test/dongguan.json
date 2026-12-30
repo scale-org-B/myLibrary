@@ -1,0 +1,10 @@
+{
+  "serverId": "dongguan-7002",
+  "DN": {
+    "cn": "bidsun.cn",
+    "o": "dongguan",
+    "ou": "dongguan",
+    "surname": "91330110MA2GLDG66X"
+  },
+  "clientServerReceiveUrl": "http://api.ebidsun.com/cloudshieldca/clientServerReceive"
+}

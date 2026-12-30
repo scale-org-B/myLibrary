@@ -1,0 +1,10 @@
+{
+  "serverId": "beijing-7000",
+  "DN": {
+    "cn": "bidsun.cn",
+    "o": "beijing",
+    "ou": "beijing",
+    "surname": "91330110MA2GLDG66X"
+  },
+  "clientServerReceiveUrl": "http://api.ebidsun.com/cloudshieldca/clientServerReceive"
+}
